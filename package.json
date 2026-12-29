@@ -7,15 +7,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bgd-labs/aave-proof-of-reserve.git"
+    "url": "git+https://github.com/aave-dao/aave-proof-of-reserve.git"
   },
   "keywords": [],
   "author": "BGD labs",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/bgd-labs/aave-proof-of-reserve/issues"
+    "url": "https://github.com/aave-dao/aave-proof-of-reserve/issues"
   },
-  "homepage": "https://github.com/bgd-labs/aave-proof-of-reserve#readme",
+  "homepage": "https://github.com/aave-dao/aave-proof-of-reserve#readme",
   "devDependencies": {
     "prettier": "2.8.7",
     "prettier-plugin-solidity": "1.1.3"
